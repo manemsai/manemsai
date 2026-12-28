@@ -1,70 +1,80 @@
-# Hi, I'm Mohana Sai Manem 👋
+# Hi there, I'm Mohana Uma Sai Manem! 👋
 
-### Generative AI Engineer | Agentic AI | Machine Learning | Cloud AI
+## 🌟 About Me
 
-I build intelligent AI applications using **LLMs, Retrieval-Augmented Generation (RAG), AI agents, machine learning, and cloud technologies**. My background combines **9 years of engineering experience in the energy industry** with an **M.S. in Data Analytics from Clark University** and hands-on development across Generative AI, machine learning, conversational AI, and MLOps.
+I am an AI Engineer building **agentic AI systems** — LLM agents, Retrieval-Augmented Generation (RAG), and multi-step tool-calling workflows — with a focus on **agent observability and evaluation**: tracing what an agent did, measuring whether it worked, and making it reliable in production, not just impressive in a demo.
 
-I am focused on building production-oriented **Agentic AI systems, RAG applications, AI assistants, and multi-step LLM workflows**.
-
-## 🚀 Current Focus
-- 🤖 Agentic AI applications and intelligent assistants
-- 🧠 LLM orchestration with LangChain and LangGraph
-- 🔎 Retrieval-Augmented Generation (RAG) pipelines
-- 🛠️ Tool-enabled AI agents and API integrations
-- ☁️ Generative AI solutions on AWS and Azure
-- ⚙️ MLOps, model deployment, and monitoring
-- 📊 Machine learning, forecasting, and predictive analytics
-
-## 🧰 Technical Stack
-**Generative AI & Agentic AI**  
-LLMs · RAG · LangChain · LangGraph · Prompt Engineering · Embeddings · Vector Search · AI Agents · Tool Calling
-
-**Programming & Machine Learning**  
-Python · SQL · Pandas · NumPy · Scikit-learn · XGBoost · TensorFlow · PyTorch
-
-**Cloud & AI Platforms**  
-AWS Bedrock · Amazon SageMaker · AWS Lambda · Azure Machine Learning · Azure AI
-
-**MLOps & Application Development**  
-Docker · Kubernetes · FastAPI · MLflow · Streamlit · Git · GitHub
-
-**Data & Analytics**  
-Snowflake · PostgreSQL · MySQL · PySpark · Power BI · Tableau
-
-## 🌟 Featured Projects
-
-### 🤖 [Agentic AI on Azure](https://github.com/manemsai/AgenticAI-on-Azure)
-Hands-on exploration of agentic AI architectures and AI application development using Azure technologies.
-
-### 🎓 [AgenticEd](https://github.com/manemsai/AgenticEd)
-Agentic AI project focused on applying intelligent agents to educational workflows and AI-assisted experiences.
-
-### 🏥 [HealthPA Agentic AI](https://github.com/manemsai/healthpa-agentic-ai)
-Agentic AI project exploring AI-assisted healthcare workflows and tool-driven intelligent systems.
-
-### 💬 [Conversational AI Chatbot](https://github.com/manemsai/Chatbot)
-Conversational AI project demonstrating chatbot development and practical NLP/AI application patterns.
-
-### 📝 [AI MCQ Generator](https://github.com/manemsai/MCQ-Generator)
-AI-powered application for generating multiple-choice questions from source content.
-
-### 🌬️ [Wind Power Prediction](https://github.com/manemsai/wind-power-prediction)
-Machine learning project for renewable-energy power forecasting using operational and weather-related features.
-
-## 👨‍💻 Professional Background
-Before moving deeper into AI and data science, I spent **9 years in power plant engineering and operations**, progressing from Graduate Executive Trainee to Executive Engineer. This experience built a strong foundation in complex systems, operational decision-making, reliability, energy optimization, and real-world engineering problem solving.
-
-I later completed my **Master of Science in Data Analytics at Clark University**, expanding that engineering foundation into machine learning, deep learning, NLP, data engineering, and Generative AI.
-
-Today, I bring both perspectives together: **engineering domain knowledge + data + AI**.
-
-## 🎯 Areas of Interest
-Generative AI · Agentic AI · RAG · Multi-Agent Systems · LLM Applications · Conversational AI · Machine Learning · MLOps · Cloud AI · Energy AI
-
-## 📫 Connect With Me
-- **LinkedIn:** [Mohana Sai Manem](https://www.linkedin.com/in/mohanamanem/)
-- **GitHub:** [@manemsai](https://github.com/manemsai)
-- **Email:** manemmohan.217@gmail.com
+I bring 11+ years across data analytics, machine learning, and enterprise AI, and an M.S. in Data Analytics from Clark University (3.96/4.0). My work spans agentic AI architecture, LLM application development, MLOps, and cloud AI on AWS, Azure, and GCP. I also created [AgenticEd Academy](https://agenticedacademy.com), a free academy for learning to build AI agents.
 
 ---
-### Building intelligent systems that connect AI with real-world engineering and business problems.
+
+🚀 My Skills
+
+🤖 Agentic AI & GenAI:
+LangGraph, LangChain, CrewAI, MCP
+RAG — Embeddings, Vector Search, Retrieval Evaluation
+LLM Tool Calling, Multi-Agent Workflows
+Agent Observability, Tracing & Evaluation
+Prompt Engineering, LLM Application Design
+
+🖥️ Programming Languages:
+Python
+SQL
+TypeScript / JavaScript
+
+⚡ Machine Learning:
+TensorFlow, PyTorch
+Scikit-learn, XGBoost
+Pandas, NumPy
+NLP, Time Series Forecasting
+
+🔧 Frameworks & Tools:
+FastAPI, Flask, Streamlit
+MLflow
+React, Vite
+
+🏛️ Databases & Big Data:
+PostgreSQL, MySQL
+Snowflake
+PySpark
+
+☁️ Cloud & DevOps:
+AWS (Bedrock, SageMaker, Lambda, S3, EC2)
+Azure AI, Azure Machine Learning
+GCP
+Docker, Kubernetes, CI/CD, GitHub Actions
+
+🔥 AI Infrastructure & Reliability:
+Agent System Design & Scalability
+Evaluation Pipelines & Failure Analysis
+API Design, Caching, Rate Limiting
+MLOps — Deployment, Monitoring, Model Lifecycle
+
+---
+
+## 🌐 Projects
+Here are a few projects I've worked on:
+
+- **[HealthPA Agentic AI](https://github.com/manemsai/healthpa-agentic-ai)**: Agentic AI system for healthcare workflows — tool-driven agents with tests, CI, and a documented architecture.
+- **[AgenticEd Academy](https://agenticedacademy.com)**: Free AI-agent teaching academy I created — structured courses and hands-on labs. Code: [manemsai/AgenticEd](https://github.com/manemsai/AgenticEd)
+- **[Palle Ruchulu Pickles](https://www.palleruchulu.in)**: Live e-commerce site for our family pickle business — TypeScript/React storefront with WhatsApp checkout, serving customers across India. Code: [manemsai/palle-ruchulu-online](https://github.com/manemsai/palle-ruchulu-online)
+- **[AI MCQ Generator](https://github.com/manemsai/MCQ-Generator)**: AI application that generates multiple-choice questions from source content for educators.
+- **[Wind Power Prediction](https://github.com/manemsai/wind-power-prediction)**: ML/DL forecasting of wind power from weather variables, served through a Streamlit app.
+- **[Conversational AI Chatbot](https://github.com/manemsai/Chatbot)**: Dialogflow chatbot for food ordering and order tracking.
+
+---
+
+## 📈 Stats
+![Mohana Uma Sai Manem's GitHub Stats](https://github-readme-stats.vercel.app/api?username=manemsai&show_icons=true&theme=radical)
+
+---
+
+## 📫 Let's Connect
+- **LinkedIn**: [Mohana Uma Sai Manem](https://www.linkedin.com/in/mohanamanem/)
+- **Email**: manemmohan.217@gmail.com
+
+---
+
+✨ Always excited to learn, collaborate, and build agentic systems that work in production. Feel free to explore my repositories and reach out. Let's build something amazing together!
+
+You can explore more of my work by visiting my [GitHub repositories](https://github.com/manemsai?tab=repositories).
