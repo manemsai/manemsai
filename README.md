@@ -65,7 +65,12 @@ Here are a few projects I've worked on:
 ---
 
 ## 📈 Stats
-![Mohana Uma Sai Manem's GitHub Stats](https://github-stats-extended.vercel.app/api?username=manemsai&show_icons=true&theme=radical)
+![Mohana Uma Sai Manem's GitHub profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manemsai&theme=radical)
+
+![Mohana Uma Sai Manem's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=manemsai&theme=radical)
+![Mohana Uma Sai Manem's repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=manemsai&theme=radical)
+
+![Mohana Uma Sai Manem's GitHub streak](https://streak-stats.demolab.com/?user=manemsai&theme=radical)
 
 ---
 
