@@ -65,7 +65,7 @@ Here are a few projects I've worked on:
 ---
 
 ## 📈 Stats
-![Mohana Uma Sai Manem's GitHub Stats](https://github-readme-stats.vercel.app/api?username=manemsai&show_icons=true&theme=radical)
+![Mohana Uma Sai Manem's GitHub Stats](https://github-stats-extended.vercel.app/api?username=manemsai&show_icons=true&theme=radical)
 
 ---
 
