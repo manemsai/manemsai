@@ -2,9 +2,11 @@
 
 ## 🌟 About Me
 
-I am an AI Engineer building **agentic AI systems** — LLM agents, Retrieval-Augmented Generation (RAG), and multi-step tool-calling workflows — with a focus on **agent observability and evaluation**: tracing what an agent did, measuring whether it worked, and making it reliable in production, not just impressive in a demo.
+I'm an AI Engineer. I build AI agents and RAG systems, mostly with LangGraph and MCP, and I spend a lot of time on the part people skip: checking whether the agent actually did the right thing. That means evals, tracing, and looking at cost and latency, not just whether the demo worked once.
 
-I bring 11+ years across data analytics, machine learning, and enterprise AI, and an M.S. in Data Analytics from Clark University (3.96/4.0). My work spans agentic AI architecture, LLM application development, MLOps, and cloud AI on AWS, Azure, and GCP. I also created [AgenticEd Academy](https://agenticedacademy.com), a free academy for learning to build AI agents.
+I have 11+ years of experience across data analytics, machine learning, and enterprise AI. I did my M.S. in Data Analytics at Clark University (3.96/4.0). Before AI, I worked in power plant engineering, which is probably why I care so much about systems behaving properly in production.
+
+I also run [AgenticEd Academy](https://agenticedacademy.com), where I teach people how to build AI agents. It's free.
 
 ---
 
@@ -12,10 +14,9 @@ I bring 11+ years across data analytics, machine learning, and enterprise AI, an
 
 🤖 Agentic AI & GenAI:
 LangGraph, LangChain, CrewAI, MCP
-RAG — Embeddings, Vector Search, Retrieval Evaluation
-LLM Tool Calling, Multi-Agent Workflows
-Agent Observability, Tracing & Evaluation
-Prompt Engineering, LLM Application Design
+RAG, embeddings, vector search
+Tool calling, multi-agent workflows
+Agent evals, tracing, observability
 
 🖥️ Programming Languages:
 Python
@@ -26,7 +27,7 @@ TypeScript / JavaScript
 TensorFlow, PyTorch
 Scikit-learn, XGBoost
 Pandas, NumPy
-NLP, Time Series Forecasting
+NLP, time series forecasting
 
 🔧 Frameworks & Tools:
 FastAPI, Flask, Streamlit
@@ -44,27 +45,22 @@ Azure AI, Azure Machine Learning
 GCP
 Docker, Kubernetes, CI/CD, GitHub Actions
 
-🔥 AI Infrastructure & Reliability:
-Agent System Design & Scalability
-Evaluation Pipelines & Failure Analysis
-API Design, Caching, Rate Limiting
-MLOps — Deployment, Monitoring, Model Lifecycle
-
 ---
 
 ## 🌐 Projects
-Here are a few projects I've worked on:
+Some of my work:
 
-- **[HealthPA Agentic AI](https://github.com/manemsai/healthpa-agentic-ai)**: Agentic AI system for healthcare workflows — tool-driven agents with tests, CI, and a documented architecture.
-- **[AgenticEd Academy](https://agenticedacademy.com)**: Free AI-agent teaching academy I created — structured courses and hands-on labs. Code: [manemsai/AgenticEd](https://github.com/manemsai/AgenticEd)
-- **[Palle Ruchulu Pickles](https://www.palleruchulu.in)**: Live e-commerce site for our family pickle business — TypeScript/React storefront with WhatsApp checkout, serving customers across India. Code: [manemsai/palle-ruchulu-online](https://github.com/manemsai/palle-ruchulu-online)
-- **[AI MCQ Generator](https://github.com/manemsai/MCQ-Generator)**: AI application that generates multiple-choice questions from source content for educators.
-- **[Wind Power Prediction](https://github.com/manemsai/wind-power-prediction)**: ML/DL forecasting of wind power from weather variables, served through a Streamlit app.
-- **[Conversational AI Chatbot](https://github.com/manemsai/Chatbot)**: Dialogflow chatbot for food ordering and order tracking.
+- **[HealthPA Agentic AI](https://github.com/manemsai/healthpa-agentic-ai)**: An agent system that answers healthcare policy questions from policy documents, with evidence for every answer. Built with LangGraph, FAISS, FastAPI and MCP. Has tests and CI.
+- **[AgenticEd Academy](https://agenticedacademy.com)**: My free academy for learning to build AI agents, with courses and hands-on labs. Code: [manemsai/AgenticEd](https://github.com/manemsai/AgenticEd)
+- **[Palle Ruchulu Pickles](https://www.palleruchulu.in)**: The website for our family pickle business. Customers order on the site and check out on WhatsApp. We deliver across India. Code: [manemsai/palle-ruchulu-online](https://github.com/manemsai/palle-ruchulu-online)
+- **[AI MCQ Generator](https://github.com/manemsai/MCQ-Generator)**: Generates multiple-choice questions from a document. Useful for teachers making quizzes.
+- **[Wind Power Prediction](https://github.com/manemsai/wind-power-prediction)**: Predicts wind turbine power from weather data. XGBoost got R² 0.9667, LSTM got 0.92. There's a Streamlit app to try it.
+- **[Conversational AI Chatbot](https://github.com/manemsai/Chatbot)**: A Dialogflow chatbot for food ordering and order tracking.
 
 ---
 
 ## 📈 Stats
+
 ![Mohana Uma Sai Manem's GitHub profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manemsai&theme=radical)
 
 ![Mohana Uma Sai Manem's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=manemsai&theme=radical)
@@ -80,6 +76,4 @@ Here are a few projects I've worked on:
 
 ---
 
-✨ Always excited to learn, collaborate, and build agentic systems that work in production. Feel free to explore my repositories and reach out. Let's build something amazing together!
-
-You can explore more of my work by visiting my [GitHub repositories](https://github.com/manemsai?tab=repositories).
+Happy to connect with people working on AI agents, evals, or observability. You can see the rest of my work in my [repositories](https://github.com/manemsai?tab=repositories).
